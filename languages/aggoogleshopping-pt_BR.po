@@ -1,0 +1,85 @@
+# Copyright (C) 2026 AGTI
+# This file is distributed under the same license as the AG Google Shopping Feed package.
+msgid ""
+msgstr ""
+"Project-Id-Version: AG Google Shopping Feed 1.0.0\n"
+"Report-Msgid-Bugs-To: https://analytics.agti.eng.br\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: aggoogleshopping\n"
+
+msgid "AG Google Shopping Feed requires WooCommerce to be active."
+msgstr "AG Google Shopping Feed requer WooCommerce ativo."
+
+msgid "Settings saved."
+msgstr "Configurações salvas."
+
+msgid "Feed regenerated with %d products."
+msgstr "Feed regenerado com %d produtos."
+
+msgid "Error regenerating feed: "
+msgstr "Erro ao regenerar feed: "
+
+msgid "Token rotated. Update the URL in SmartVitrines / AGTI Analytics Dashboard."
+msgstr "Token rotacionado. Atualize a URL no SmartVitrines / Dashboard AGTI Analytics."
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "Feed ID/SKU field"
+msgstr "Campo ID/SKU no feed"
+
+msgid "SKU (reference)"
+msgstr "SKU (referência)"
+
+msgid "GTIN / global unique ID"
+msgstr "GTIN / global unique ID"
+
+msgid "Internal WooCommerce ID"
+msgstr "ID interno WooCommerce"
+
+msgid "Must match the SmartVitrines tenant sku_field."
+msgstr "Deve coincidir com o sku_field do tenant SmartVitrines."
+
+msgid "Cron hour (0–23)"
+msgstr "Hora do cron (0–23)"
+
+msgid "Daily feed regeneration (WP-Cron hourly tick + when opening this screen)."
+msgstr "Regeneração diária do feed (WP-Cron horário + ao abrir esta tela)."
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Google Shopping feed"
+msgstr "Feed Google Shopping"
+
+msgid "Feed URL (copy to SmartVitrines / AGTI Analytics Dashboard):"
+msgstr "URL do feed (copie para o SmartVitrines / Dashboard AGTI Analytics):"
+
+msgid "Last generated:"
+msgstr "Última geração:"
+
+msgid "Token (prefix):"
+msgstr "Token (início):"
+
+msgid "Regenerate feed now"
+msgstr "Regenerar feed agora"
+
+msgid "Rotate token? The old URL will stop working."
+msgstr "Rotacionar token? A URL antiga deixará de funcionar."
+
+msgid "Rotate token"
+msgstr "Rotacionar token"
+
+msgid "Paste this URL in Settings → XML feed in the AGTI Analytics Dashboard."
+msgstr "Cole esta URL em Configurações → Feed XML do Dashboard AGTI Analytics."
+
+msgid "Google Shopping Feed"
+msgstr "Google Shopping Feed"
+
+msgid "AG Google Shopping Feed"
+msgstr "AG Google Shopping Feed"

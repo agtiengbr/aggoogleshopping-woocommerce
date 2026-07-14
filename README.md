@@ -1,18 +1,32 @@
-# aggoogleshopping for WooCommerce
+# AG Google Shopping Feed (WooCommerce)
 
-Gera feed RSS Google Shopping (`g:*`) com extensões SmartVitrines (`sv:*`) para `sv:catalog:sync`.
+Companion do SmartVitrines — **mesmo modelo** do módulo PrestaShop `aggoogleshopping`.
 
-## URL do feed
+## Recursos
+
+- XML Google Shopping (`g:id`, `g:availability`, `g:price`, `g:description`, `g:brand`, `g:gtin`, …)
+- Campos extras `sv:*` (`active`, `quantity`, `allow_backorder`, `in_stock`, `available_date`)
+- **Token na URL** — obrigatório; rotacionável no painel
+- Regeneração manual + regeneração diária (hora configurável / WP-Cron)
+- Feed em disco (`wp-content/uploads/aggoogleshopping/feed.xml`)
+
+## Requisitos
+
+- WordPress 6.0+
+- WooCommerce 8.0+
+- PHP 7.4+
+
+## Instalação
+
+1. Instale/ative o plugin
+2. **WooCommerce → Google Shopping Feed**
+3. Copie a **URL do feed** (já inclui `token=…`) para o Dashboard AGTI Analytics (`xml_feed_url`)
+4. Alinhe o campo ID/SKU com o tenant SmartVitrines
+
+## URL
 
 ```
-{site_url}/?aggoogleshopping_feed=1
+https://sua-loja/?aggoogleshopping_feed=1&token=SEU_TOKEN
 ```
 
-Configure essa URL no Dashboard AGTI Analytics (`xml_feed_url`).
-
-## Compatível com
-
-- `g:id`, `g:title`, `g:price`, `g:image_link`, `g:availability`, `g:item_group_id`
-- `sv:active`, `sv:quantity`, `sv:allow_backorder`, `sv:available_date`
-
-Alinhe o **Identificador (g:id)** com o plugin SmartVitrines e o `sku_field` do tenant.
+Sem token válido → HTTP **401** `unauthorized`.
